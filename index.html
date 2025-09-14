@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>So-So Creative | Social Media Management</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-poppins text-charcoal bg-white">
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white bg-opacity-90 shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center relative">
+            <div class="flex items-center">
+                <img src="assets/logo.JPG" alt="So-So Creative Logo" class="h-12 object-contain">
+                <span class="ml-3 text-xl font-bold">So-So Creative</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="hover:text-pink-500 transition">About</a>
+                <a href="#services" class="hover:text-turquoise-500 transition">Services</a>
+                <a href="#portfolio" class="hover:text-yellow-500 transition">Portfolio</a>
+                <a href="#contact" class="hover:text-pink-500 transition">Contact</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-gray-100 transition">
+                <i data-feather="menu" class="w-6 h-6"></i>
+            </button>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="mobile-menu">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center justify-center pt-20">
+        <div class="container mx-auto px-6 py-20 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                <h1 class="text-5xl md:text-6xl font-bold mb-6 text-white">
+                    <span class="handwriting block text-6xl md:text-7xl">Helping brands grow</span>
+                    through impactful content.
+                </h1>
+                <p class="text-xl text-white mb-8">Creative social media management that keeps your brand top of mind.</p>
+                <a href="#contact" class="btn-primary text-white px-8 py-3 rounded-full text-lg font-semibold inline-block">Work With Me</a>
+            </div>
+            <div class="md:w-1/2" data-aos="fade-left">
+                <div class="paint-splash rounded-3xl overflow-hidden shadow-2xl">
+                    <img src="assets/hero.jpg" alt="Social Media Content" class="w-full h-auto opacity-90">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <div class="section-divider"></div>
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-16 text-center" data-aos="fade-up">
+                <span class="handwriting text-5xl block mb-2">Nice to meet you!</span>
+                About So-So Creative
+            </h2>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <div class="rounded-3xl overflow-hidden shadow-xl">
+                        <img src="assets/logo.JPG" alt="Professional Headshot" class="w-full h-auto">
+                    </div>
+                </div>
+                <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                    <p class="text-lg mb-6">Sales and marketing professional with 15 years of experience, passionate about helping brands stand out through impactful strategies and creative storytelling.</p>
+                    <p class="text-lg mb-6">With a love for content creation, I specialize in blending business growth with engaging, authentic connections that drive results.</p>
+                    <div class="flex space-x-4 mt-8">
+                        <a href="https://www.instagram.com/shyramg/" class="bg-gray-100 p-3 rounded-full hover:bg-pink-100 transition">
+                            <i data-feather="instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <div class="section-divider rotate-180"></div>
+    <section id="services" class="py-20 bg-gradient-to-b from-pink-50 to-turquoise-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold mb-4">
+                    <span class="handwriting text-5xl block mb-2">Let's grow together</span>
+                    Services
+                </h2>
+                <p class="text-xl max-w-2xl mx-auto">Social media management tailored to keep your brand top of mind.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg service-card transition duration-500" data-aos="fade-up">
+                    <div class="w-16 h-16 rounded-full bg-pink-100 flex items-center justify-center mb-6">
+                        <i data-feather="edit-3" class="text-pink-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Custom Social Media Management</h3>
+                    <p class="text-gray-600">Tailored content creation and posting schedules designed specifically for your brand's voice and audience.</p>
+                </div>
+                <!-- Service Card 2 -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg service-card transition duration-500" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 rounded-full bg-yellow-100 flex items-center justify-center mb-6">
+                        <i data-feather="bar-chart-2" class="text-yellow-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Strategy & Analytics</h3>
+                    <p class="text-gray-600">Data-driven strategies with regular performance reports to ensure your social media is working for you.</p>
+                </div>
+                <!-- Service Card 3 -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg service-card transition duration-500" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 rounded-full bg-turquoise-100 flex items-center justify-center mb-6">
+                        <i data-feather="users" class="text-turquoise-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Engagement & Community Management</h3>
+                    <p class="text-gray-600">Building authentic relationships with your audience through thoughtful engagement and conversation.</p>
+                </div>
+                <!-- Service Card 4 -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg service-card transition duration-500" data-aos="fade-up">
+                    <div class="w-16 h-16 rounded-full bg-pink-100 flex items-center justify-center mb-6">
+                        <i data-feather="search" class="text-pink-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Platform Audits</h3>
+                    <p class="text-gray-600">Comprehensive review of your current social media presence with actionable recommendations.</p>
+                </div>
+                <!-- Service Card 5 -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg service-card transition duration-500" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-16 h-16 rounded-full bg-yellow-100 flex items-center justify-center mb-6">
+                        <i data-feather="dollar-sign" class="text-yellow-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Paid Ad Management</h3>
+                    <p class="text-gray-600">Strategic ad campaigns designed to maximize your budget and reach your ideal customers.</p>
+                </div>
+                <!-- Service Card 6 -->
+                <div class="bg-white rounded-3xl p-8 shadow-lg service-card transition duration-500" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-16 h-16 rounded-full bg-turquoise-100 flex items-center justify-center mb-6">
+                        <i data-feather="calendar" class="text-turquoise-500 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Content Calendar Planning</h3>
+                    <p class="text-gray-600">Organized, strategic planning to ensure consistent, on-brand content throughout the year.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <div class="section-divider"></div>
+    <section id="portfolio" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold mb-4">
+                    <span class="handwriting text-5xl block mb-2">Recent work</span>
+                    Portfolio
+                </h2>
+                <p class="text-xl max-w-2xl mx-auto">A selection of social media content created for clients across various industries.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Portfolio Item 1 -->
+                <div class="rounded-3xl overflow-hidden shadow-lg" data-aos="fade-up">
+                    <video src="assets/vid1.MP4" class="w-full aspect-[9/16] object-cover" controls preload="auto" poster="assets/vid1.MP4#t=0.5"></video>
+                    <div class="p-6 bg-gray-50">
+                        <h3 class="text-xl font-bold mb-2">Fabletics</h3>
+                        <p class="text-gray-600">fabletics has thought of everything! This fit is perfect for the colder mornings while allowing me to transition into the warmer day. Hey, it's FL😂 the weather right now is indecisive.</p>
+                    </div>
+                </div>
+                <!-- Portfolio Item 2 -->
+                <div class="rounded-3xl overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <video src="assets/vid2.MP4" class="w-full aspect-[9/16] object-cover" controls preload="auto"></video>
+                    <div class="p-6 bg-gray-50">
+                        <h3 class="text-xl font-bold mb-2">Besties, I'm in LOVE ♥️ with Fabletics!</h3>
+                        <p class="text-gray-600">fabletics has the perfect fits for everyday wear. They're reasonably priced, great quality and do you see how cute ☺️!!? Don't say I don't put you on! 💅🏼</p>
+                    </div>
+                </div>
+                <!-- Portfolio Item 3 -->
+                <div class="rounded-3xl overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <video src="assets/vid3.MP4" class="w-full aspect-[9/16] object-cover" controls preload="auto"></video>
+                    <div class="p-6 bg-gray-50">
+                        <h3 class="text-xl font-bold mb-2">VIREN</h3>
+                        <p class="text-gray-600">Another gym fit? Yes, please 😎 80% of my closet is gym gear😩 some for the gym, some for running errands and sometimes they switch roles 😂 Viren has some cool styles and the quality is A1! If you don't know what A1 means, it means legit, good, etc.😂</p>
+                    </div>
+                </div>
+                <!-- Portfolio Item 4 -->
+                <div class="rounded-3xl overflow-hidden shadow-lg" data-aos="fade-up">
+                    <img src="assets/pic1.JPG" alt="Portfolio Item" class="w-full aspect-square object-cover">
+                    <div class="p-6 bg-gray-50">
+                        <h3 class="text-xl font-bold mb-2">When gym wear meets comfy loungewear 🥰</h3>
+                        <p class="text-gray-600">Ladies we're all guilty of wearing gym wear as outerwear and @fabletics has you covered with comfortable pieces that are perfect for a lazy day at home💖- YES PLEASE! Would you wear this out? 🤔</p>
+                    </div>
+                </div>
+                <!-- Portfolio Item 5 -->
+                <div class="rounded-3xl overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <img src="assets/pic2.JPG" alt="Portfolio Item" class="w-full aspect-square object-cover">
+                    <div class="p-6 bg-gray-50">
+                        <h3 class="text-xl font-bold mb-2">It's the SHOES 🍓 for me!</h3>
+                        <p class="text-gray-600">Shoes can make or break an outfit and these shoes can do no wrong! Paired with the perfect pair of jeans and a cute top and 💥 you slay! You asked me so imma telling 😎! You can get these perfect for summer shoes @betseyjohnson you're welcome! 💋 📸 @laythwhitepage - he also does videography! See my previous post with this same look. Ladies if you're looking to film great content he got you😎 for a fee of course. Do these slay!?</p>
+                    </div>
+                </div>
+                <!-- Portfolio Item 6 -->
+                <div class="rounded-3xl overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <img src="assets/pic3.JPG" alt="Portfolio Item" class="w-full aspect-square object-cover">
+                    <div class="p-6 bg-gray-50">
+                        <h3 class="text-xl font-bold mb-2">Coming in hot!💋</h3>
+                        <p class="text-gray-600">New product coming soon! Tap for deets on where to find this must have piece! #shapewear</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <div class="section-divider rotate-180"></div>
+    <section id="contact" class="py-20 bg-gradient-to-b from-pink-50 to-turquoise-50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold mb-4">
+                    <span class="handwriting text-5xl block mb-2">Let's create</span>
+                    something impactful together
+                </h2>
+                <p class="text-xl">Ready to elevate your social media presence? Get in touch to discuss how we can work together.</p>
+            </div>
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-8" data-aos="fade-right">
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-lg font-medium mb-2">Your Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-pink-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-lg font-medium mb-2">Email Address</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-pink-500">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-lg font-medium mb-2">Your Message</label>
+                            <textarea id="message" rows="5" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-pink-500"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary text-white px-8 py-3 rounded-full text-lg font-semibold inline-block w-full md:w-auto">Send Message</button>
+                    </form>
+                </div>
+                <div class="md:w-1/2 md:pl-8" data-aos="fade-left">
+                    <div class="bg-white p-8 rounded-3xl shadow-lg h-full">
+                        <h3 class="text-2xl font-bold mb-6">Other Ways to Connect</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-pink-100 p-3 rounded-full mr-4">
+                                    <i data-feather="instagram" class="text-pink-500"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg">Instagram</h4>
+                                    <p class="text-gray-600">Send me a direct message</p>
+                                    <a href="https://www.instagram.com/direct/t/shyramg/" class="inline-block mt-2 bg-pink-500 text-white px-4 py-2 rounded-full hover:bg-pink-600 transition">Send Message</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center">
+                        <img src="assets/logo.JPG" alt="So-So Creative Logo" class="w-10 h-10 rounded-full object-cover">
+                        <span class="ml-3 text-xl font-bold">So-So Creative</span>
+                    </div>
+                    <p class="mt-4 text-gray-400">Creative social media management that drives results.</p>
+                </div>
+                <div class="flex flex-col md:flex-row md:space-x-12 space-y-4 md:space-y-0">
+                    <div>
+                        <h4 class="font-bold text-lg mb-4">Quick Links</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#about" class="hover:text-pink-400 transition">About</a></li>
+                            <li><a href="#services" class="hover:text-turquoise-400 transition">Services</a></li>
+                            <li><a href="#portfolio" class="hover:text-yellow-400 transition">Portfolio</a></li>
+                            <li><a href="#contact" class="hover:text-pink-400 transition">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-4">Services</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="hover:text-pink-400 transition">Social Media Management</a></li>
+                            <li><a href="#" class="hover:text-turquoise-400 transition">Content Strategy</a></li>
+                            <li><a href="#" class="hover:text-yellow-400 transition">Paid Advertising</a></li>
+                            <li><a href="#" class="hover:text-pink-400 transition">Brand Consulting</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gradient mt-12 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center mb-6">
+                    <div class="flex items-center mb-4 md:mb-0">
+                        <img src="assets/logo.JPG" alt="So-So Creative Logo" class="h-8 object-contain mr-3">
+                        <span class="text-white font-semibold text-lg">So-So Creative</span>
+                    </div>
+                    <div class="flex space-x-6">
+                        <a href="#about" class="text-gray-400 hover:text-pink-400 transition duration-300">About</a>
+                        <a href="#services" class="text-gray-400 hover:text-turquoise-400 transition duration-300">Services</a>
+                        <a href="#portfolio" class="text-gray-400 hover:text-yellow-400 transition duration-300">Portfolio</a>
+                        <a href="#contact" class="text-gray-400 hover:text-pink-400 transition duration-300">Contact</a>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 mb-4 md:mb-0 text-sm">© 2024 So-So Creative. All rights reserved. Made with ❤️ for amazing brands.</p>
+                    <div class="flex flex-wrap justify-center md:justify-end space-x-4 text-sm">
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300 hover:underline">Privacy Policy</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition duration-300 hover:underline">Terms of Service</a>
+                        <a href="https://thefreewebsitewizards.com/?fbclid=PAZXh0bgNhZW0CMTEAAad0Jm-GNlXnPPJ1LVG1DBVBoUGdRHC5m3FFwUqGHjUfujAnDPDhsINN8mAv1A_aem_owWh2qpkEErFPYCqV9cPEg" class="text-pink-400 hover:text-pink-300 transition duration-300 font-medium hover:underline" target="_blank">Built by The Free Website Wizards</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
