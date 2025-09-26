@@ -1,5 +1,91 @@
+/* Global Styles to Prevent Page Scrolling */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
 .hero-bg {
     background: linear-gradient(135deg, #F58DA8 0%, #32C8C8 50%, #E6B800 100%);
+}
+
+/* Brands Section Styles */
+.brands-container {
+    height: 200px;
+    margin: 2rem 0;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Hide scrollbars for all browsers */
+.brands-container::-webkit-scrollbar {
+    display: none;
+}
+.brands-container {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.brands-wrapper {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+.brands-slide {
+    display: flex;
+    align-items: center;
+    animation: scroll 25s linear infinite;
+    user-select: none;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Pause animation on hover */
+.brands-container:hover .brands-slide {
+    animation-play-state: paused;
+}
+
+/* Ensure brand images are properly sized */
+.brand-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem;
+    min-width: 15rem;
+    transition: transform 0.3s ease;
+}
+
+.brand-item:hover {
+    transform: scale(1.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .brand-item {
+        min-width: 100px;
+        padding: 0.5rem;
+    }
+    
+    .brand-item img {
+        height: 6rem !important;
+    }
+    
+    .brands-container {
+        height: 140px;
+    }
 }
 .paint-splash {
     /* Background image removed to eliminate crack effect */
